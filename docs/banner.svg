@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#825aff" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#1a0f3a"/>
+      <stop offset="1" stop-color="#05030c"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowS" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1276" height="356" fill="none" stroke="#7a4dff" stroke-width="3" filter="url(#glowS)"/>
+
+  <!-- nemici decorativi -->
+  <g fill="#0a0718" stroke-width="3" filter="url(#glowS)">
+    <polygon points="150,80 182,98 150,116" stroke="#ff3b6b"/>
+    <polygon points="230,250 250,270 230,290 210,270" stroke="#ffd23b"/>
+    <rect x="1080" y="70" width="32" height="32" stroke="#b45cff" transform="rotate(20 1096 86)"/>
+    <polygon points="1130,230 1152,243 1152,268 1130,281 1108,268 1108,243" stroke="#3bff8a"/>
+    <polygon points="1010,290 1034,302 1010,314" stroke="#ff3b6b"/>
+    <polygon points="90,200 108,190 112,210" stroke="#ff3b6b"/>
+  </g>
+  <g fill="#ff4f6a" filter="url(#glowS)">
+    <circle cx="330" cy="110" r="5"/><circle cx="960" cy="120" r="5"/><circle cx="990" cy="250" r="5"/>
+  </g>
+  <!-- navicella e colpi -->
+  <g filter="url(#glowS)">
+    <polygon points="300,262 268,244 278,262 268,280" fill="#3bf0ff" fill-opacity="0.2" stroke="#3bf0ff" stroke-width="3" transform="rotate(-20 285 262)"/>
+    <line x1="330" y1="244" x2="350" y2="237" stroke="#c8fbff" stroke-width="4" stroke-linecap="round"/>
+    <line x1="380" y1="226" x2="400" y2="219" stroke="#c8fbff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <text x="640" y="185" text-anchor="middle" font-family="Segoe UI, Arial Black, Helvetica, sans-serif" font-size="128" font-weight="900" fill="#3bf0ff" filter="url(#glow)" letter-spacing="6">NEON RIFT</text>
+  <text x="640" y="250" text-anchor="middle" font-family="Segoe UI, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#b45cff" letter-spacing="8">ARENA · ARCADE · SHOOTER</text>
+  <text x="640" y="300" text-anchor="middle" font-family="Segoe UI, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#e6e1ff" fill-opacity="0.7">HTML5 · gioca nel browser · nessuna installazione</text>
+</svg>
